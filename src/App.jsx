@@ -6,7 +6,7 @@ import './App.css'
 
 function App() {
   const ROUND_TIME = 20;
-  const numberOfCards = 10;
+  const numberOfCards = 8;
   
   const makeInitialPlayers = () => [
     { name: 'Player 1', best: 0, time: Infinity },
@@ -81,7 +81,7 @@ function App() {
     }
   }
 
-  
+
   function renderPhase() {
     switch(phase) {
       case 'mode':
@@ -101,7 +101,6 @@ function App() {
             gameMode={gameMode}
             players={players}
             restartGame={restartGame}
-            getWinner={getWinner}
           />)
       default:
         return null;
@@ -153,6 +152,7 @@ function ModeSelect( { setGameMode, startTurn } ) {
 }
 
 function Results( { gameMode, players, restartGame } ) {
+  
   function getWinner() {
     if (players[0].best === players[1].best && players[0].time === players[1].time) return "DRAW!"
     if (players[0].best > players[1].best || players[0].best === players[1].best && players[0].time < players[1].time) return "PLAYER 1 WON!"
