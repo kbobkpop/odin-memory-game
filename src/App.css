@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 24px;
+  margin: 0px;
+}
+
+.outer-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+}
+
+.game-header .header-top-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.headline {
+  font-weight: 600;
+}
+
+.timer {
+  text-align: center;
+  color: red;
+  font-size: 48px;
+  font-weight: 500;
+}
+
+.score-board {
+  display: grid;
+  grid-template-columns: 1fr auto; 
+  column-gap: 8px;
+}
+
+.top-left-corner {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.score-board {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+}
+
+.cards-container {
+  flex: 1;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+}
+
+.pokemon-card {
+    cursor: pointer;
+}
+
+.rules {
+  text-align: center;
+}
+
+.winner {
+  text-align: center;
+  background-color: lightcoral;
+}
+
+.card-inner {
+  display: flex;
+  flex-direction: column;
+  box-shadow: 6px 3px 3px grey;
+  align-items: center;
+  background: lightgray;
+  padding: 8px;
+  border-radius: 8px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.centered {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.buttons {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 8px;
+}
+
+button {
+  padding: 8px;
+  font-size: larger;
+}
+
+.play-again {
+  margin-top: 8px;
+}
+
+.results {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.results-title {
+  text-align: justify;
+  text-align-last: justify;
+}
+
+.results div {
+  font-size: larger;
+}
+
+.pokemon-card:active .card-inner {
+  transform: scale(0.92);
+}
